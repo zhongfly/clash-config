@@ -18,3 +18,5 @@ payload:
 # e-hentai
 - DOMAIN-SUFFIX,e-hentai.org
 - DOMAIN-SUFFIX,ehentai.org
+# zaimanhua dns故障
+- DOMAIN-SUFFIX,zaimanhua.com
